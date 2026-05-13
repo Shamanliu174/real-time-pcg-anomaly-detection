@@ -1,4 +1,3 @@
-$ cat <<'DOCEOF' > /home/user/README.md
 # Real-Time Anomaly Detection in Biomedical Signals
 
 A machine learning pipeline for real-time heart sound (PCG) anomaly detection, developed as a Final Year Project at Hong Kong Baptist University (2026). The system reproduces and extends top-performing methods from the 2016 PhysioNet/CinC Challenge, achieving clinical-grade sensitivity within a strict real-time latency budget.
@@ -123,4 +122,3 @@ Under Leave-One-Database-Out (LODO) evaluation, mean AUC drops from 0.9717 to 0.
 4. Lin et al. (2017) — Focal Loss for Dense Object Detection
 5. PhysioNet/CinC 2016 Challenge Dataset — https://physionet.org/content/challenge-2016/1.0.0/
 DOCEOF
-echo "Done"
